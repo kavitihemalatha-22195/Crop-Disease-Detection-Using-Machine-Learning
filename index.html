@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Disease Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 Crop Disease Detection</h1>
+    <p>Smart Agriculture Using Machine Learning</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#detect">Detect Disease</a>
+    <a href="#about">About</a>
+</nav>
+
+<main class="container" id="home">
+
+    <section class="hero">
+        <h2>Protect Your Crops with Smart Technology</h2>
+        <p>
+            Upload a crop leaf image and check for possible
+            plant diseases using our detection demo.
+        </p>
+        <a href="#detect" class="hero-btn">Start Detection</a>
+    </section>
+
+    <section class="upload-section" id="detect">
+
+        <h2>🔍 Crop Disease Detection</h2>
+        <p>Upload a clear image of a crop leaf.</p>
+
+        <div class="upload-box">
+            <input type="file" id="imageInput" accept="image/*">
+
+            <label for="imageInput" class="upload-btn">
+                📷 Choose Leaf Image
+            </label>
+
+            <p id="fileName">No image selected</p>
+
+            <img id="previewImage" alt="Leaf Preview">
+
+            <button id="detectBtn" disabled>
+                Detect Disease
+            </button>
+        </div>
+
+        <p id="loading"></p>
+        <p id="error"></p>
+
+    </section>
+
+    <section class="result-section" id="resultSection">
+
+        <h2>📊 Detection Result</h2>
+
+        <div class="result-card">
+            <h3>Predicted Disease</h3>
+            <p id="diseaseName">--</p>
+
+            <h3>Confidence Score</h3>
+            <p id="confidence">--</p>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <h3>💡 Recommendation</h3>
+            <p id="recommendation">--</p>
+        </div>
+
+        <button id="resetBtn">Analyze Another Image</button>
+
+    </section>
+
+    <section class="about" id="about">
+        <h2>About This Project</h2>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <h3>🤖 Smart Detection</h3>
+                <p>Demonstrates crop disease classification.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🌿 Crop Protection</h3>
+                <p>Supports awareness of possible plant diseases.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⚡ Easy to Use</h3>
+                <p>Upload an image and view the demo result.</p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Crop Disease Detection | HTML CSS JavaScript</p>
+    <p>Healthy Crops, Better Harvests! 🌱</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
